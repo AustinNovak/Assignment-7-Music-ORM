@@ -23,8 +23,7 @@ const Track = sequelize.define("Track", {
     console.log("Database connected.");
     await sequelize.sync({ force: false }); // create tables if they don't exist
     console.log("Tables synced.");
-    // DO NOT CLOSE THE CONNECTION!
-    // await sequelize.close(); <-- remove this
+
   } catch (err) {
     console.error("Unable to connect to the database:", err);
   }
